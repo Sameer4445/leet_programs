@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/Sameer4445/leet_programs/tree/master/0029-divide-two-integers) |
+| [0319-bulb-switcher](https://github.com/Sameer4445/leet_programs/tree/master/0319-bulb-switcher) |
 | [0390-elimination-game](https://github.com/Sameer4445/leet_programs/tree/master/0390-elimination-game) |
 | [0523-continuous-subarray-sum](https://github.com/Sameer4445/leet_programs/tree/master/0523-continuous-subarray-sum) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Sameer4445/leet_programs/tree/master/0628-maximum-product-of-three-numbers) |
@@ -263,4 +264,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Sameer4445/leet_programs/tree/master/0852-peak-index-in-a-mountain-array) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Sameer4445/leet_programs/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
